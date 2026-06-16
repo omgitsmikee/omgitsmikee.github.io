@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+<script>
+  const hash = window.location.hash;
+  if (hash.includes('access_token')) {
+    window.location.href = '/the-cellar/' + hash;
+  } else {
+    window.location.href = '/the-cellar/';
+  }
+</script>
+</head>
+</html>
